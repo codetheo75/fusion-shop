@@ -1,0 +1,182 @@
+[
+    {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "category": "Electronics",
+        "price": 79.99,
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop",
+        "rating": 4.5,
+        "reviews": 234,
+        "description": "Premium wireless headphones with noise cancellation and 30-hour battery life. Experience crystal-clear audio quality.",
+        "features": [
+            "Noise Cancellation",
+            "30h Battery",
+            "Bluetooth 5.0"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Smart Watch",
+        "category": "Electronics",
+        "price": 199.99,
+        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop",
+        "rating": 4.7,
+        "reviews": 456,
+        "description": "Advanced fitness tracker with heart rate monitoring, GPS, and water resistance up to 50m.",
+        "features": [
+            "Heart Rate Monitor",
+            "GPS",
+            "Water Resistant"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Running Shoes",
+        "category": "Sports",
+        "price": 89.99,
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
+        "rating": 4.6,
+        "reviews": 342,
+        "description": "Lightweight running shoes with responsive cushioning and breathable mesh upper for maximum comfort.",
+        "features": [
+            "Lightweight",
+            "Breathable",
+            "Cushioned"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Leather Backpack",
+        "category": "Fashion",
+        "price": 129.99,
+        "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop",
+        "rating": 4.8,
+        "reviews": 189,
+        "description": "Handcrafted leather backpack with multiple compartments and laptop sleeve. Perfect for work or travel.",
+        "features": [
+            "Genuine Leather",
+            "Laptop Sleeve",
+            "Multiple Pockets"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Coffee Maker",
+        "category": "Home",
+        "price": 149.99,
+        "image": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=500&h=500&fit=crop",
+        "rating": 4.4,
+        "reviews": 278,
+        "description": "Programmable coffee maker with thermal carafe, brew strength control, and auto shut-off feature.",
+        "features": [
+            "Programmable",
+            "Thermal Carafe",
+            "Auto Shut-off"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Yoga Mat",
+        "category": "Sports",
+        "price": 39.99,
+        "image": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=500&h=500&fit=crop",
+        "rating": 4.5,
+        "reviews": 512,
+        "description": "Eco-friendly yoga mat with superior grip and cushioning. Non-slip surface for all types of yoga.",
+        "features": [
+            "Eco-Friendly",
+            "Non-Slip",
+            "6mm Thick"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Designer Sunglasses",
+        "category": "Fashion",
+        "price": 159.99,
+        "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500&h=500&fit=crop",
+        "rating": 4.9,
+        "reviews": 423,
+        "description": "Polarized designer sunglasses with UV400 protection and scratch-resistant lenses.",
+        "features": [
+            "Polarized",
+            "UV400",
+            "Scratch Resistant"
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Desk Lamp",
+        "category": "Home",
+        "price": 49.99,
+        "image": "https://images.unsplash.com/photo-1565602332803-d24a90d5c0c0?w=500&h=500&fit=crop",
+        "rating": 4.3,
+        "reviews": 156,
+        "description": "LED desk lamp with adjustable brightness and color temperature. USB charging port included.",
+        "features": [
+            "LED",
+            "Adjustable",
+            "USB Port"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Wireless Mouse",
+        "category": "Electronics",
+        "price": 29.99,
+        "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&h=500&fit=crop",
+        "rating": 4.4,
+        "reviews": 389,
+        "description": "Ergonomic wireless mouse with precision tracking and long battery life.",
+        "features": [
+            "Ergonomic",
+            "Wireless",
+            "Precision Tracking"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Winter Jacket",
+        "category": "Fashion",
+        "price": 179.99,
+        "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=500&fit=crop",
+        "rating": 4.7,
+        "reviews": 267,
+        "description": "Insulated winter jacket with waterproof exterior and removable hood. Stay warm in style.",
+        "features": [
+            "Waterproof",
+            "Insulated",
+            "Removable Hood"
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Blender",
+        "category": "Home",
+        "price": 89.99,
+        "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=500&h=500&fit=crop",
+        "rating": 4.6,
+        "reviews": 334,
+        "description": "High-powered blender perfect for smoothies, soups, and more. Easy to clean and dishwasher safe.",
+        "features": [
+            "1000W Motor",
+            "BPA-Free",
+            "Dishwasher Safe"
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Basketball",
+        "category": "Sports",
+        "price": 34.99,
+        "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=500&h=500&fit=crop",
+        "rating": 4.5,
+        "reviews": 445,
+        "description": "Official size basketball with superior grip and durability. Perfect for indoor and outdoor play.",
+        "features": [
+            "Official Size",
+            "Durable",
+            "All-Surface"
+        ]
+    }
+]

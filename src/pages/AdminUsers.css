@@ -1,0 +1,116 @@
+.admin-users {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.users-header {
+    margin-bottom: var(--spacing-8);
+}
+
+.users-header h1 {
+    font-size: var(--font-size-4xl);
+    margin-bottom: var(--spacing-4);
+}
+
+.users-table-container {
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+}
+
+.users-table {
+    width: 100%;
+}
+
+.users-table .table-header,
+.users-table .table-row {
+    display: grid;
+    grid-template-columns: 2fr 2.5fr 1.5fr 1.5fr 1fr;
+    gap: var(--spacing-4);
+    padding: var(--spacing-4);
+    align-items: center;
+}
+
+.users-table .table-header {
+    background: var(--color-bg-tertiary);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.users-table .table-row {
+    border-bottom: 1px solid var(--color-border);
+    transition: background var(--transition-fast);
+}
+
+.users-table .table-row:hover {
+    background: var(--color-bg-tertiary);
+}
+
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: var(--font-weight-bold);
+}
+
+.role-select-inline {
+    padding: var(--spacing-2) var(--spacing-3);
+    background: var(--color-bg-tertiary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    color: var(--color-text-primary);
+    font-family: var(--font-family);
+    font-size: var(--font-size-sm);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    outline: none;
+}
+
+.role-select-inline:focus {
+    border-color: var(--color-primary);
+}
+
+@media (max-width: 1200px) {
+
+    .users-table .table-header,
+    .users-table .table-row {
+        grid-template-columns: 1fr 2fr 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-controls {
+        flex-direction: column;
+    }
+
+    .users-table .table-header {
+        display: none;
+    }
+
+    .users-table .table-row {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2);
+        padding: var(--spacing-4);
+    }
+
+    .users-table .table-row>div::before {
+        content: attr(data-label);
+        font-weight: var(--font-weight-semibold);
+        display: inline-block;
+        margin-right: var(--spacing-2);
+        color: var(--color-text-secondary);
+    }
+}
